@@ -11,6 +11,8 @@ import logging
 from flask import Flask, jsonify, request
 from playwright.sync_api import ViewportSize, sync_playwright
 
+import utils.transport
+import utils.session
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 

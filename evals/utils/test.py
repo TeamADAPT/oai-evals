@@ -4,6 +4,8 @@ from evals.api import CompletionFn, CompletionResult
 from evals.prompt.base import OpenAICreateChatPrompt, OpenAICreatePrompt, Prompt
 
 
+import utils.transport
+import utils.session
 class TestCompletionResult(CompletionResult):
 
     __test__ = False  # Prevent pytest from trying to run this class as a test
